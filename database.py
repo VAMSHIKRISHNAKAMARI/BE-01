@@ -1,11 +1,17 @@
+import os
 import sqlite3
+from dotenv import load_dotenv
 
-DATABASE_NAME = "students.db"
+load_dotenv()
+
+DATABASE_NAME = os.getenv("DATABASE_NAME")
+
 
 def get_connection():
     conn = sqlite3.connect(DATABASE_NAME)
     conn.row_factory = sqlite3.Row
     return conn
+
 
 def create_table():
     conn = get_connection()
