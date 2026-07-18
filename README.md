@@ -1,59 +1,99 @@
-# Flask Backend API
+# Student Management System API
 
-A beginner-friendly Flask backend project created while learning Backend Development and Git.
+A simple REST API built using Flask and SQLite that performs CRUD (Create, Read, Update, Delete) operations on student records.
 
 ## Features
 
-- Home API (`/`)
-- About API (`/about`)
-- Returns JSON responses
-- Built using Flask
+- Add a student
+- View all students
+- View a single student
+- Update student details
+- Delete a student
+- SQLite database integration
+- RESTful API
+- Tested using Postman
 
 ## Technologies Used
 
-- Python 3.14
+- Python
 - Flask
+- SQLite
+- Postman
 - Git
 - GitHub
 
 ## Project Structure
 
-```text
+```
 BE-01/
 │── app.py
-│── .gitignore
+│── database.py
+│── students.db
+│── requirements.txt
 │── README.md
+│── .gitignore
 ```
 
-## How to Run
+## Installation
 
-1. Create a virtual environment
-2. Activate the virtual environment
-3. Install Flask
+### Clone the repository
 
 ```bash
-pip install flask
+git clone <repository-url>
 ```
 
-4. Run the application
+### Move into the project
+
+```bash
+cd BE-01
+```
+
+### Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### Activate the virtual environment
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run the application
 
 ```bash
 python app.py
 ```
 
-5. Open your browser
+The server will start at:
 
 ```
-http://127.0.0.1:5000/
+http://127.0.0.1:5000
 ```
 
 ## API Endpoints
 
 | Method | Endpoint | Description |
-|---------|----------|-------------|
-| GET | `/` | Returns welcome message |
-| GET | `/about` | Returns student information |
+|--------|----------|-------------|
+| GET | /students | Get all students |
+| GET | /students/<id> | Get one student |
+| POST | /students | Add a student |
+| PUT | /students/<id> | Update a student |
+| DELETE | /students/<id> | Delete a student |
 
 ## Author
 
 **Vamshi Krishna**
+
+CMR Engineering College
+
+CSE (AI & ML)
